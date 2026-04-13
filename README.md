@@ -24,3 +24,4 @@ yarn bundle:android
 - `src/config/mini-apps.config.tsx` là nguồn cấu hình tập trung cho mini-app metadata, dev port và CDN URL.
 # root-app
 # root-app
+# root-app
